@@ -78,7 +78,7 @@ with col3:
     st.write(
         "- **Random Forest** vs. **XGBoost**\n"
         "- Velocidades: **50%**, **75%** e **100%**\n"
-        "- Diagnóstico de até **23 condições**"
+        "- Diagnóstico de até **24 condições**"
     )
 
 st.markdown("---")
