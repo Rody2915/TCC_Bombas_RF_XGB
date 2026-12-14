@@ -175,13 +175,17 @@ DICON_FALHAS = {
     "stator short": {"nome": "Curto-Circuito no Estator", "desc": "Falha severa de isolamento nas bobinas elétricas do estator.", "cor": "red"}
 }
 
+
 def tratar_classe_label(classe_bruta):
     classe_limpa = str(classe_bruta).lower().strip()
-    for chave in DICON_FALHAS.keys():
+    # Ordena das chaves mais longas para as mais curtas para evitar que "healthy" capture "healthy noise"
+    chaves_ordenadas = sorted(DICON_FALHAS.keys(), key=len, reverse=True)
+    for chave in chaves_ordenadas:
         if chave in classe_limpa:
             severidade = "".join(filter(str.isdigit, classe_limpa))
             return chave, severidade if severidade else "Única"
     return "desconhecida", "Desconhecida"
+
 
 # ==============================================================================
 # BARRA LATERAL (SELEÇÃO DE ALGORITMO + VELOCIDADE FIXA + SENSOR)
