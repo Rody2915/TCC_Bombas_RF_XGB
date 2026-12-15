@@ -72,4 +72,5 @@ as 3 velocidades de rotação disponibilizadas.
 
 4. A pasta "scripts" tem 3 arquivos, o primeiro "Arquivos.py" conta a quantidade de arquivos e colunas que tem em cada pasta de velocidade,
 como BRUISMA et al disse que houve falhas na captação dos dados, então rodei para garantir a quantidade de dados em cada velocidade. 
-O "Graf_metricas.py"
+O "Graf_metricas.py" gera os gráficos comparativos das 3 velocidades entre Random Forest e XGBoost entre as métricas usadas.
+O "Gráficos.py"
