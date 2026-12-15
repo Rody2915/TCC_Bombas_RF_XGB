@@ -57,3 +57,15 @@ Próximos Passos:
 - Frequência Dominante
 - Energia Espectral
 - Integração com Streamlit
+
+14/12/2026
+A ideia era fazer um read.me contando a evolução ao longo dos meses, o problema é que depois de um tempo eu esqueci de atualizar ele,
+então foi só dizer como os arquivos estão organizados:
+
+1. Todos os arquivos em "arquivos antigos" são referentes ao código inicial, como ele começou, como eu fui testando os parâmetros, etc.
+Ele é interessante caso você queira ter uma ideia de progressão.
+
+2. A pasta "dados_processados" é referente aos dados brutos após terem passados pelo MAD e pelo FFT, assim gerando 3 arquivos referentes 
+as 3 velocidades de rotação disponibilizadas.
+
+3.
