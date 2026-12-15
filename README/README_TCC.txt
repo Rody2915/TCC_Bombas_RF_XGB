@@ -68,4 +68,8 @@ Ele é interessante caso você queira ter uma ideia de progressão.
 2. A pasta "dados_processados" é referente aos dados brutos após terem passados pelo MAD e pelo FFT, assim gerando 3 arquivos referentes 
 as 3 velocidades de rotação disponibilizadas.
 
-3.
+3. A pasta "modelo" é referente aos 6 modelos treinados, 2 para cada velocidade, 1 de Random Forest e 1 de XGBoost
+
+4. A pasta "scripts" tem 3 arquivos, o primeiro "Arquivos.py" conta a quantidade de arquivos e colunas que tem em cada pasta de velocidade,
+como BRUISMA et al disse que houve falhas na captação dos dados, então rodei para garantir a quantidade de dados em cada velocidade. 
+O "Graf_metricas.py"
