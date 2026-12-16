@@ -68,9 +68,28 @@ Ele é interessante caso você queira ter uma ideia de progressão.
 2. A pasta "dados_processados" é referente aos dados brutos após terem passados pelo MAD e pelo FFT, assim gerando 3 arquivos referentes 
 as 3 velocidades de rotação disponibilizadas.
 
-3. A pasta "modelo" é referente aos 6 modelos treinados, 2 para cada velocidade, 1 de Random Forest e 1 de XGBoost
+3. A pasta "modelo" é referente aos 6 modelos treinados, 2 para cada velocidade, 1 de Random Forest e 1 de XGBoost. Dentro dessa pasta tem
+um arquivo chamado "Avaliar_modelos.py", ele é responsável por gerar dois arquivos excel mostrando as configurações que foram as melhores
+para os modelos nas 3 velocidades do XGBoost e do Random Forest.
 
 4. A pasta "scripts" tem 3 arquivos, o primeiro "Arquivos.py" conta a quantidade de arquivos e colunas que tem em cada pasta de velocidade,
 como BRUISMA et al disse que houve falhas na captação dos dados, então rodei para garantir a quantidade de dados em cada velocidade. 
 O "Graf_metricas.py" gera os gráficos comparativos das 3 velocidades entre Random Forest e XGBoost entre as métricas usadas.
 O "Gráficos.py" é um arquivo antigo, depois eu tenho que mover ele para a pasta "arquivos antigos"
+
+16/12/2026
+Continuando as explicações:
+
+5. A pasta de visualizações são onde todos os gráficos gerados pelos códigos foram colocados. Nela também está os arquivos excel gerados do
+"Avaliar_modelos.py", e outros códigos que geram arquivos em excel, além disso as matrizes de confusão também estão aqui.
+
+6. Agora os arquivos que estão fora das pastas que são ".gitignore", que serve para ignorar os arquivos .pdf e .csv das pastas, explicando melhor:
+como todo o projeto foi feito utilizando um computador local e depois foi subido para o git a pasta com todos os arquivos .csv com os dados brutos
+estava no meio das pastas que foram subidas, porém o git não suportava os arquivos por serem muito grande, os arquivos .pdf foram ignorados por
+serem especificações da base de dados e não tem relação com os códigos; o arquivo "requirements.txt", está com todos os requisitos das bibliotecas
+necessárias para rodar o código, é necessário para que o site hospedado no steamlit funcione; a "contagem_detalhada_dataset.xlsx" é o arquivo que mostra
+a contagem da quantidade total de arquivos, colunas e dados em cada velocidade. Já a "auditoria_completa_dataset.xlsx" mostra a mesma coisa só que com 
+nomes mais simplificados.
+
+
+
