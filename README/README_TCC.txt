@@ -1,3 +1,5 @@
+O site está hospedado em: https://tccbombasrfxgb-egukwxwjqpapxgihyckwwv.streamlit.app/
+
 03/08/2026
 
 
@@ -109,4 +111,4 @@ esse arquivo .py usa os arquivos da pasta "pages" (1,2 e 3) para criar as págin
 importantes desse trabalho, esse arquivo é responsável por gerar e treinar todos os modelos, cuidado na hora de rodar ele, ele exige muito e demora para criar os
 modelos; por último o arquivo "Importancia_features.py" é responsável por gerar os gráficos e os excel das features mais importantes que estão na pasta "visualizacoes"
  
-
+O site está hospedado em: https://tccbombasrfxgb-egukwxwjqpapxgihyckwwv.streamlit.app/
