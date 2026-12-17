@@ -101,14 +101,17 @@ padrão do streamlit, se não me engano é 100 MB por arquivo, essa "config.toml
 
 8. Agora finalmente a pasta do "app", nela tem uma pasta chamada "pages" referentes as páginas da interface web, sendo "1_Analise.py" referente a página 
 Analise da aplicação, nesse arquivo .py está a programação para a utilização dos modelos, a parte dos cálculos e onde os arquivos .csv são carregados. 
-Nessa página também mostra qual a falha, severidade e qual a confiança da predição que o modelo escolhido (XGBoost ou Random Forest, a velocidade, e o canal usado) identificou; o arquivo "2_Resultados.py" referente a página Resultados, nela estão todos os resultados de alguns dos calculos feito como: Curtose, RMS, etc (os mais relevantes). Esses pontos calculados estão em um gráfico de dispersão, onde há os pontos de todas as condições, e é possível escolher quais condições 
-serão vistas no gráfico. Nessa página há também os gráficos comparativos dos modelos, os gráficos mostrando as 15 features mais importantes em cada modelo,
-há também mais outros gráficos nessa página; O arquivo "3_Sobre.py" mostra algumas informações sobre mim na página Sobre no site; o arquivo "Matriz_confusão.py"
-gera os .png das Matrizes de Confusão que ficam na pasta "visualizacoes".
+Nessa página também mostra qual a falha, severidade e qual a confiança da predição que o modelo escolhido (XGBoost ou Random Forest, a velocidade, 
+e o canal usado) identificou; o arquivo "2_Resultados.py" referente a página Resultados, nela estão todos os resultados de alguns dos calculos feito como:
+Curtose, RMS, etc (os mais relevantes). Esses pontos calculados estão em um gráfico de dispersão, onde há os pontos de todas as condições, e é possível 
+escolher quais condições serão vistas no gráfico. Nessa página há também os gráficos comparativos dos modelos, os gráficos mostrando as 15 features mais
+importantes em cada modelo, há também mais outros gráficos nessa página; O arquivo "3_Sobre.py" mostra algumas informações sobre mim na página Sobre no 
+site; o arquivo "Matriz_confusão.py" gera os .png das Matrizes de Confusão que ficam na pasta "visualizacoes".
 
-9. Continuando na pasta "app" agora fora da pasta "pages" há 3 arquivos, o primeiro "app.py" é o arquivo que gera a interface web e cria a home page do site (App)
-esse arquivo .py usa os arquivos da pasta "pages" (1,2 e 3) para criar as páginas na web; O segundo arquivo "extrair_features.py", esse arquivo é um dos mais 
-importantes desse trabalho, esse arquivo é responsável por gerar e treinar todos os modelos, cuidado na hora de rodar ele, ele exige muito e demora para criar os
-modelos; por último o arquivo "Importancia_features.py" é responsável por gerar os gráficos e os excel das features mais importantes que estão na pasta "visualizacoes"
+9. Continuando na pasta "app" agora fora da pasta "pages" há 3 arquivos, o primeiro "app.py" é o arquivo que gera a interface web e cria a home page do site 
+(App) esse arquivo .py usa os arquivos da pasta "pages" (1,2 e 3) para criar as páginas na web; O segundo arquivo "extrair_features.py", esse arquivo é um 
+dos mais importantes desse trabalho, esse arquivo é responsável por gerar e treinar todos os modelos, cuidado na hora de rodar ele, ele exige muito e demora 
+para criar os modelos; por último o arquivo "Importancia_features.py" é responsável por gerar os gráficos e os excel das features mais importantes que estão 
+na pasta "visualizacoes"
  
 O site está hospedado em: https://tccbombasrfxgb-egukwxwjqpapxgihyckwwv.streamlit.app/
